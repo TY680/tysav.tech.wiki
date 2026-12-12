@@ -1,0 +1,2 @@
+[GET](git@github.com:TY680/tysav.tech.git)
+git@github.com:TY680/tysav.tech.git[pull](https://tysav.tech/13)
